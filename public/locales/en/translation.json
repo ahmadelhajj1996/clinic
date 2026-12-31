@@ -1,0 +1,98 @@
+{
+  "brand": {
+    "name": "Dr. Hanan Ahmad Shokry"
+  },
+  "booking": {
+    "message": "Hello, I would like to book a dental appointment."
+  },
+  "actions": {
+    "switchLanguage": "التبديل إلى العربية",
+    "backToTop": "Back to top",
+    "whatsapp": "Book on WhatsApp"
+  },
+  "hero": {
+    "ariaLabel": "Welcome",
+    "phone": "Call the clinic",
+    "goToSlide": "Show slide {{number}}",
+    "description": "Dental care for adults and children, with clear explanations at every step of your treatment.",
+    "primaryButton": "Book an Appointment",
+    "secondaryButton": "Our Services",
+    "slides": {
+      "checkup": "Healthy teeth start with regular check-ups",
+      "cosmetic": "A smile you feel confident sharing",
+      "family": "Dental care for the whole family",
+      "comfort": "A calm, comfortable visit"
+    }
+  },
+  "about": {
+    "title": "About the Clinic",
+    "description1": "At Dr. Hanan Ahmed Dental Clinic, we care for your oral health with attention and respect. From routine check-ups to restorative and cosmetic treatment, each plan is built around your needs.",
+    "description2": "We take time to listen, explain your options and answer your questions, so you can make decisions about your treatment with confidence. Our aim is to help you keep a healthy smile for the long term."
+  },
+  "services": {
+    "title": "Our Services",
+    "items": {
+      "checkup": {
+        "title": "Check-ups & Cleaning",
+        "description": "Routine examinations and professional cleaning to help prevent decay and gum disease."
+      },
+      "fillings": {
+        "title": "Fillings & Restorations",
+        "description": "Repair of decayed or damaged teeth to restore comfort and function."
+      },
+      "rootCanal": {
+        "title": "Root Canal Treatment",
+        "description": "Treatment of infected or inflamed tooth pulp to help save the natural tooth."
+      },
+      "whitening": {
+        "title": "Teeth Whitening",
+        "description": "Professional whitening, offered after an examination confirms it is suitable for you."
+      },
+      "cosmetic": {
+        "title": "Cosmetic Dentistry",
+        "description": "Options that improve the shape, colour and appearance of your smile."
+      },
+      "children": {
+        "title": "Children's Dentistry",
+        "description": "Gentle visits that help children build healthy habits and feel at ease."
+      }
+    }
+  },
+  "why": {
+    "title": "Why Choose Us",
+    "items": {
+      "gentle": {
+        "title": "Gentle Care",
+        "description": "We work at a comfortable pace and check how you feel throughout your visit."
+      },
+      "hygiene": {
+        "title": "Hygiene First",
+        "description": "Instruments are sterilised and treatment areas are disinfected between patients."
+      },
+      "clear": {
+        "title": "Clear Explanations",
+        "description": "You will understand your options and expected costs before treatment begins."
+      },
+      "booking": {
+        "title": "Easy Booking",
+        "description": "Contact us to arrange a time that suits your schedule."
+      },
+      "family": {
+        "title": "Family Friendly",
+        "description": "A welcoming place for both adults and children."
+      }
+    }
+  },
+  "map": {
+    "title": "Visit Us",
+    "location": "Clinic location",
+    "contact": "Contact Information",
+    "address": "Address",
+    "email": "Email",
+    "phone": "Phone",
+    "comingSoon": "Coming soon"
+  },
+  "footer": {
+    "rights": "All rights reserved."
+  }
+}
