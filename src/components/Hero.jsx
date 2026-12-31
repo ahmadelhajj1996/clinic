@@ -72,15 +72,7 @@
                 {t("hero.secondaryButton")}
               </button>
 
-              {phone && (
-                <a
-                  href={telUrl(phone)}
-                  aria-label={t("hero.phone")}
-                  className={`${SECONDARY_CLASS} !px-3`}
-                >
-                  <Phone className="h-6 w-6" aria-hidden="true" />
-                </a>
-              )}
+        
             </div>
           </div>
 
