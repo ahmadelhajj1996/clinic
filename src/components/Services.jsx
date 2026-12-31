@@ -1,4 +1,11 @@
-import { Activity, Baby, ShieldPlus, Smile, Sparkles, Stethoscope } from "lucide-react";
+import {
+  Activity,
+  Baby,
+  ShieldPlus,
+  Smile,
+  Sparkles,
+  Stethoscope,
+} from "lucide-react";
 import { useTranslation } from "react-i18next";
 import useInView from "../hooks/useInView";
 import AnimatedBackground from "./AnimatedBackground";
@@ -32,15 +39,9 @@ function ServiceCard({ serviceKey, Icon, delay }) {
       style={{ animationDelay: `${delay}ms`, animationFillMode: "backwards" }}
     >
       <div className={CARD_CLASS}>
-        <span className="mb-5 inline-flex h-12 w-12 items-center justify-center rounded-xl bg-rose-100 text-rose-600">
-          <Icon className="h-6 w-6" strokeWidth={1.8} aria-hidden="true" />
-        </span>
         <h3 className="mb-2 text-xl font-bold text-slate-900">
-          {t(`services.items.${serviceKey}.title`)}
+          {t(`${serviceKey}`)}
         </h3>
-        <p className="leading-7 text-slate-600">
-          {t(`services.items.${serviceKey}.description`)}
-        </p>
       </div>
     </li>
   );
@@ -56,14 +57,12 @@ function Services() {
 
       <Section id="services" title={t("services.title")}>
         <ul className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
-          {SERVICES.map(({ key, Icon }, index) => (
-            <ServiceCard
-              key={key}
-              serviceKey={key}
-              Icon={Icon}
-              delay={(index % 3) * STAGGER_MS}
-            />
-          ))}
+          <ServiceCard serviceKey={"service1"} />
+          <ServiceCard serviceKey={"service2"} />
+          <ServiceCard serviceKey={"service3"} />
+          <ServiceCard serviceKey={"service4"} />
+          <ServiceCard serviceKey={"service5"} />
+          <ServiceCard serviceKey={"service6"} />
         </ul>
       </Section>
     </div>
