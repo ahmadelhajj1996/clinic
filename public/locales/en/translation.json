@@ -1,6 +1,6 @@
 {
   "brand": {
-    "name": "Dr. Hanan Ahmad Shokry"
+    "name": "Dr. Hanan Ahmad Alkawarit"
   },
   "booking": {
     "message": "Hello, I would like to book a dental appointment."
@@ -29,35 +29,19 @@
     "description1": "At Dr. Hanan Ahmed Dental Clinic, we care for your oral health with attention and respect. From routine check-ups to restorative and cosmetic treatment, each plan is built around your needs.",
     "description2": "We take time to listen, explain your options and answer your questions, so you can make decisions about your treatment with confidence. Our aim is to help you keep a healthy smile for the long term."
   },
+
+  "service1": "Dental Implants",
+  "service2": "Hollywood Smile",
+  "service3": "Root Canal Treatment",
+  "service4": "Restorative and Cosmetic Dentistry",
+  "service5": "Non-Surgical Aesthetic Treatments: Fillers, Botox, and Mesotherapy.",
+  "service6": "Teeth Whitening",
+  
+  
   "services": {
-    "title": "Our Services",
-    "items": {
-      "checkup": {
-        "title": "Check-ups & Cleaning",
-        "description": "Routine examinations and professional cleaning to help prevent decay and gum disease."
-      },
-      "fillings": {
-        "title": "Fillings & Restorations",
-        "description": "Repair of decayed or damaged teeth to restore comfort and function."
-      },
-      "rootCanal": {
-        "title": "Root Canal Treatment",
-        "description": "Treatment of infected or inflamed tooth pulp to help save the natural tooth."
-      },
-      "whitening": {
-        "title": "Teeth Whitening",
-        "description": "Professional whitening, offered after an examination confirms it is suitable for you."
-      },
-      "cosmetic": {
-        "title": "Cosmetic Dentistry",
-        "description": "Options that improve the shape, colour and appearance of your smile."
-      },
-      "children": {
-        "title": "Children's Dentistry",
-        "description": "Gentle visits that help children build healthy habits and feel at ease."
-      }
-    }
+    "title": "Our Services"
   },
+
   "why": {
     "title": "Why Choose Us",
     "items": {
@@ -85,12 +69,12 @@
   },
   "map": {
     "title": "Visit Us",
-    "location": "Clinic location",
+    "location": "Clinic Location",
     "contact": "Contact Information",
     "address": "Address",
     "email": "Email",
     "phone": "Phone",
-    "comingSoon": "Coming soon"
+    "comingSoon": "Coming Soon"
   },
   "footer": {
     "rights": "All rights reserved."
