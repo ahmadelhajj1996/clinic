@@ -9,8 +9,8 @@ export const CLINIC = {
   phones: ["+963 996 992 004"],
   email: "",
   address: {
-    en: "Daraa, Al-Harra, Public Square Abu Rashed Medical Complex Above Al-Duraibi Goldsmiths",
-    ar: " درعا الحارة الساحة العامة مجمع أبو راشد الطبي فوق صاغة الدريبي  ",
+    en: "Daraa, Al-Harra, Al-Harra ,  Public Square Abu Rashed Medical Complex Above Al-Duraibi Goldsmiths",
+    ar: " درعا - الحارة - الساحة العامة - مجمع أبو راشد الطبي - فوق صاغة الدريبي  ",
   }, // Opens the clinic's location in Google Maps.
   mapUrl: "https://goo.gl/maps/zTQvHtm7qL9UiS9s7?g_st=ac",
   // Shows the map inside the page, centered on the clinic's coordinates.
